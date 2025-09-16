@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JVC</title>
+        <!-- type font chữ -->
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="./assets/css/base.css">
+        <link rel="stylesheet" href="./assets/css/index.css">
+        <link rel="stylesheet" href="./assets/css/modal_login_register.css">
+        <link rel="stylesheet" href="./assets/css/brand.css">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+        <link rel="stylesheet" href="./assets/fonts/fontawesome-free-6.5.2-web/css/all.min.css">
+
+
+        <!-- JS -->
+        <script src="./assets/js/jquery-3.7.1.js"></script>
+        <script src="./assets/js/Scroll.js"></script>
+        <script src="./assets/js/middle__header.js"></script>
+        <script src="./assets/js/scriptCheckLogin.js"></script>
+
+    </head>
+    
+    <body>
+        <div id="top-app" class="app">
+            <!-- ------------------------------------------------------HEADER---------------------------------------------------------------- -->
+            <header class="header">
+                <div class="header__top">
+                    <a class="header__top-logo" href="index.html">
+                        <img id="logo" src="./assets/img/logo.png" alt="">
+                    </a>
+                    <div class="search-site">
+                        <input class="text-search" type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..." onkeyup="showSuggestions(this.value)">
+                        <button class="btn-search">
+                            <i class="fa-solid fa-magnifying-glass" style=" background-color: white; color: black;"></i>
+                        </button>
+                        <ul id="suggestions" class="suggestions-list" style="display: none;"></ul>
+                    </div>
+                    <div class="header__top-contact">
+                        <a class="header__top-a" href="">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span >
+                                <span>1800 9473</span><br>
+                                <span>Hotline bán hàng</span>
+                            </span>
+                        </a>                          
+                    </div>
+
+                    <div class="header__top-user">
+                        <a class="header__top-a" href="">
+                            <i class="fa-solid fa-user"></i>
+                            <div>
+                                <a class="a-login" id="accountManagement" style="display: none;" href="accountmanagement.html">Quản lý tài khoản</a>
+                                <a class="a-login" id="login" href="login.html">Đăng nhập</a><a class="a-login" id="logoutButton" style="display: none;" href="">Đăng xuất </a></br>
+                                <a class="a-login" id="register" href="register.html">Đăng ký</a>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="header__top-cart">
+                        <a class="header__top-a" href="cart.html">
+                            <span id="count-in-cart">0</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span style="line-height: 33px;">Giỏ hàng</span>
+                        </a>
+                        <div class="detail-cart">
+                            <!-- <div class="empty__detail-cart">Giỏ hàng trống</div> -->
+
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="header__bottom">
+                    <ul id="txt-banner">
+                        <li>
+                            <div id="all-li1">
+                                <div id="line">
+                                    <i class="line-i"></i>
+                                    <i class="line-i"></i>
+                                    <i class="line-i"></i>
+                                </div>
+                                <a id="category" href="">DANH MỤC SẢN PHẨM</a>
+
+                                <ul id="txt-banner-category">
+                                    <li id="rubik-basic">
+                                        <a id="a-BOMELLI-bike" href="bomellibrand.html">BOMELLI</a>
+                                    </li>
+                                    <li id="rubik-variant">
+                                        <a id="a-dkbike-bike" href="dkbikebrands.html">DKBIKE</a>
+                                    </li>
+                                    <li id="rubik-combo">
+                                        <a id="a-hitase-bike" href="hitasabrands.html">HITASA</a>
+                                    </li>
+                                    <li id="rubik-accessory">
+                                        <a id="a-jvc-bike" href="jvcbrands.html">JVC</a>
+                                    </li>
+                                    <li id="rubik-spiner">
+                                        <a id="a-yadea-bike" href="yadeabrands.html">YADEA</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li><a href="index.html">TRANG CHỦ</a></li>
+                        <li><a href="introduce.html">GIỚI THIỆU</a></li>
+                        <li><a href="news.html">TIN TỨC</a></li>
+                        <!-- <li><a href="">MUA HÀNG</a></li> -->
+                        <li><a id="to-contact" href="#all-contact">LIÊN HỆ</a></li>
+                    </ul>
+                </div>
+            </header>
+            <!-- -----------------------------------------------------------------------MIDDLE---------------------------------------------------------------------- -->
+            <div class="middle">
+                <div class="all__section">
+                    <div class="all__section-header">
+                        <span class="all__section-header-text">Trang chủ</span>
+                        <span>Hãng JVC</span>
+                    </div>
+                    <div class="all__section-col-main">
+                        <div class="all-section-select">
+                            <a href="bomellibrand.html">Bomelli</a>
+                            <a href="dkbikebrands.html">DK Bike</a>
+                            <a href="hitasabrands.html">Hitasa</a>
+                            <a href="jvcbrands.html">JVC</a>
+                            <a href="yadeabrands.html">Yadea</a>
+                        </div>
+                        <div class="all__section-title">
+                            <h1>JVC</h1>
+                        </div>
+                        <div class="all__products">
+                            <div class="products">
+                                <ul class="homeproducts">
+                                    <li class="item-product">
+                                        <a href="detail_product3.html">
+                                           <img src="./assets/img-products/img-product-jvc-brands/product1.png" alt="" class="img-item-product">
+                                           <h3>Xe Đạp Điện E-BIKE JVC Cap One</h3>
+                                           <div class="price-item-product">
+                                                <strong>12.690.000₫</strong>
+                                                <span>12.990.000₫</span>
+                                           </div> 
+                                        </a>
+                                    </li>
+                                    <li class="item-product">
+                                        <a href="">
+                                           <img src="./assets/img-products/img-product-jvc-brands/product2.png" alt="" class="img-item-product">
+                                           <h3>Xe Đạp Điện E-Bike JVC G10 One</h3>
+                                           <div class="price-item-product">
+                                                <strong>11.590.000₫</strong>
+                                                <span>12.390.000₫</span>
+                                           </div> 
+                                        </a>
+                                    </li>
+                                    <li class="item-product">
+                                        <a href="">
+                                           <img src="./assets/img-products/img-product-jvc-brands/product3.png" alt="" class="img-item-product">
+                                           <h3>Xe Đạp Điện E-Bike JVC G10 Premium- Bánh 16 Inches</h3>
+                                           <div class="price-item-product">
+                                                <strong>11.890.000₫</strong>
+                                                <span>12.690.000₫</span>
+                                           </div> 
+                                        </a>
+                                    </li>
+                                    <li class="item-product">
+                                        <a href="">
+                                           <img src="./assets/img-products/img-product-jvc-brands/product4.png" alt="" class="img-item-product">
+                                           <h3>
+                                            Xe Đạp Điện E-Bike JVC G8 Cute Mini – Bánh 14 Inches</h3>
+                                           <div class="price-item-product">
+                                                <strong>12.690.000₫</strong>
+                                                <span>12.990.000₫</span>
+                                           </div> 
+                                        </a>
+                                    </li>
+                                    <li class="item-product">
+                                        <a href="">
+                                           <img src="./assets/img-products/img-product-jvc-brands/product5.png" alt="" class="img-item-product">
+                                           <h3>Xe Đạp Điện E-BIKE JVC G8 Plus – Bánh 16 Inches</h3>
+                                           <div class="price-item-product">
+                                                <strong>11.490.000₫</strong>
+                                                <span>11.990.000₫</span>
+                                           </div> 
+                                        </a>
+                                    </li>
+                                    <li class="item-product">
+                                        <a href="">
+                                           <img src="./assets/img-products/img-product-jvc-brands/product6.png" alt="" class="img-item-product">
+                                           <h3>Xe Đạp Điện E-Bike JVC G8 Sport – Bánh 14 Inches</h3>
+                                           <div class="price-item-product">
+                                                <strong>12.290.000₫</strong>
+                                                <span>12.590.000₫</span>
+                                           </div> 
+                                        </a>
+                                    </li>
+                                    <li class="item-product">
+                                        <a href="">
+                                           <img src="./assets/img-products/img-product-jvc-brands/product7.png" alt="" class="img-item-product">
+                                           <h3>Xe Đạp Điện E-Bike JVC G8- Bánh 14 Inches</h3>
+                                           <div class="price-item-product">
+                                                <strong>11.590.000₫</strong>
+                                                <span>12.390.000₫</span>
+                                           </div> 
+                                        </a>
+                                    </li>
+                                </ul>                        
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+             <!-- -----------------------------------------------------------------------FOOTER ------------------------------------------------------------------------>
+             <div id="all-contact" class="footer">
+                <div class="footer__left">
+                    <p><strong>CÔNG TY CỔ PHẦN VÒNG XANH</strong></p>
+                    <p>Hotline: <strong>1800 9473</strong></p>
+                    <p>CSKH: <strong>1800 9063</strong></p>
+                    <p><strong>-TP. HCM</strong>: 100 Hải Thượng Lãn Ông, P.10, Quận 5, TP.HCM</p>
+                    <p>Email: info@xedien.vn</p>
+                    <p>ĐKKD: 0313891315 do sở KH&ĐT TP.HCM cấp 27/11/2023</p>
+                    <li class="social-link">
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/facebook.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/messager.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/zalo.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/youtube.png" alt="">
+                        </a>
+                        <a class="a-img-payment" href="">
+                            <img class="img-payment" src="./assets/img/payment.png" alt="">
+                        </a>
+                    </li>
+                </div>
+    
+
+                <div class="footer__middle">
+                    <ul>
+                        <li id="footer__middle-title">Thông Tin Công Ty</li>
+                        <li><a href="">Chính sách bảo mật thông tin</a></li>
+                        <li><a href="introduce.html">Giới thiệu</a></li>
+                        <li><a href="">Điều khoản sử dụng</a></li>
+                        <li><a href="">Trung tâm bảo hành</a></li>
+                        <li><a href="">Liên hệ, góp ý</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer__right">
+                    <ul>
+                        <li id="footer__middle-title">Hỗ trợ khách hàng</li>
+                        <li><a href="">Chính sách đổi trả hàng</a></li>
+                        <li><a href="">Chính sách bảo hành</a></li>
+                        <li><a href="">Phương thức thanh toán</a></li>
+                        <li><a href="">Giao nhận và vận chuyển</a></li>
+                        <li><a href="">Câu hỏi thường gặp</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- -------------------------------------------------------------------------SUPPORT---------------------------------------------------------------------------- -->
+
+        <div id="support">
+            <a class="a-img-support" title="Fanpage" href="">
+                <img id="icon-support-fb" class="img-support" src="./assets/img/facebook.png" alt="">
+            </a>
+            <a class="a-img-support" title="Chat Messenger" href="">
+                <img id="icon-support-msg" class="img-support" src="./assets/img/messager.png" alt="">
+            </a>
+            <a class="a-img-support" title="Chat Zalo" href="">
+                <img id="icon-support-zl" class="img-support" src="./assets/img/zalo.png" alt="">
+            </a>
+        </div>
+
+        <a href="#app" rel="nofollow" id="back-top" title="Lên đầu trang" style="display: none;">↑</a>
+
+        
+        
+    </body>
+</html>

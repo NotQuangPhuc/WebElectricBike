@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="./assets/css/registerlogin.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="loginForm">
+            <h2>Đăng nhập</h2>
+            <input type="text" placeholder="Email hoặc số điện thoại" id="loginIdentifier" required>
+            <input type="password" placeholder="Mật khẩu" id="loginPassword" required>
+            <div style="margin-bottom: 10px; text-align: right;">
+                <input type="checkbox" id="showPassword"> 
+                <label for="showPassword">Hiển thị mật khẩu</label>
+            </div>
+            <button type="submit">Đăng nhập</button>
+            <p>Chưa có tài khoản? <a href="register.html">Đăng ký</a></p>
+        </form>
+    </div>
+    <script src="./assets/js/scriptLogin.js"></script>
+    <script>
+        const showPasswordCheckbox = document.getElementById('showPassword');
+        const passwordInput = document.getElementById('loginPassword');
+
+        showPasswordCheckbox.addEventListener('change', function() {
+            if (this.checked) {
+                passwordInput.type = 'text';
+            } else {
+                passwordInput.type = 'password';
+            }
+        });
+    </script>
+</body>
+</html>

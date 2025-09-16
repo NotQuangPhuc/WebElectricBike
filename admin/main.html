@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+    <title>Website ElectricBike Admin</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel= "stylesheet" href= "https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css" >
+    <link rel= "stylesheet" href= "https://maxst.icons8.com/vue-static/landings/line-awesome/font-awesome-line-awesome/css/all.min.css" >
+</head>
+<body>
+
+    <input type="checkbox" id="nav-toggle">
+    <div class="sidebar">
+        <div class="sidebar-brand">
+            <h2><span class=""></span> <span>ElectricBike</span></h2>
+        </div>
+
+        <div class="sidebar-menu">
+            <ul>
+                <li>
+                    <a href="" class="active"><span class="las la-igloo"></span>
+                    <span>Dashboard</span></a>
+                </li>
+                <li>
+                    <a href="customer.html"><span class="las la-users"></span>
+                    <span>Khách hàng</span></a>
+                </li>
+                <li>
+                    <a href="categories.html"><span class="las la-list"></span>
+                    <span>Danh mục</span></a>
+                </li>
+                <li>
+                    <a href="products.html"><span class="las la-clipboard-list"></span>
+                    <span>Sản phẩm</span></a>
+                </li>
+                <li>
+                    <a href="orders.html"><span class="las la-shopping-bag"></span>
+                    <span>Đơn hàng</span></a>
+                </li>
+                <li>
+                    <a href="account.html"><span class="las la-user-circle"></span>
+                    <span>Tài khoản</span></a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="main-content">
+        <header>
+            <h2>
+                <label for="nav-toggle">
+                    <span class="las la-bars"></span>
+                </label>
+                Dashboard
+            </h2>
+            <div class="user-wrapper">
+                <img src="img/admin.png" width="40px" height="40px" alt="">
+                <div>
+                    <h4><span id="loggedInUser"></span></h4>
+                    <script>
+                        // Lấy tên đăng nhập từ localStorage và hiển thị
+                            var loggedInUsername = localStorage.getItem("loggedInUsername");
+                            document.getElementById("loggedInUser").textContent = loggedInUsername;
+                        </script>
+                    <small>Quản trị viên</small>
+                </div>
+                <button id="logoutButton" title="Đăng xuất"><i class="las la-sign-out-alt"></i></button> <!-- Nút đăng xuất -->
+            </div>
+        </header>
+
+        <main>
+
+            <div class="cards">
+                <div class="card-single">
+                    <div>
+                        <h1>0</h1>
+                        <span>Khách hàng</span>
+                    </div>
+                    <div>
+                        <span class="las la-users"></span>
+                    </div>
+                </div>
+                <div class="card-single">
+                    <div>
+                        <h1>0</h1>
+                        <span>Sản phẩm</span>
+                    </div>
+                    <div>
+                        <span class="las la-clipboard-list"></span>
+                    </div>
+                </div>
+                <div class="card-single">
+                    <div>
+                        <h1>0</h1>
+                        <span>Đơn hàng</span>
+                    </div>
+                    <div>
+                        <span class="las la-shopping-bag"></span>
+                    </div>
+                </div>
+                <div class="card-single">
+                    <div>
+                        <h1>$0</h1>
+                        <span>Thu nhập</span>
+                    </div>
+                    <div>
+                        <span class="lab la-google-wallet"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recent-grid">
+                <div class="projects">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Sản phẩm gần đây</h3>
+
+                            <a href="products.html"><button>Xem tất cả <span class="las la-arrow-right"></a>
+                            </span></button>
+                        </div>
+
+                        <div class="card-body">
+                            <div class="table-reponsive">
+                                <table width="100%">
+                                    <thead>
+                                        <tr>
+                                            <td>Tên sản phẩm </td>
+                                            <td>Số lượng </td>
+                                            <td>Đơn giá </td>
+                                            <td>Trạng thái </td>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="productList">
+                                        <!-- Danh sách sản phẩm sẽ được hiển thị ở đây -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="customers">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Khách hàng mới</h3>
+
+                            <a href="customer.html"><button>Xem tất cả<span class="las la-arrow-right"></span></a>
+                            </span></button>
+                        </div>
+
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table width="100%">
+                                    <thead>
+                                        <tr>
+                                            <td>Tên khách hàng</td>
+                                            <td>Số điện thoại</td>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="customerList">
+                                        <!-- Danh sách khách hàng sẽ được hiển thị ở đây -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="revenue-chart">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Thống kê doanh thu theo tháng</h3>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="jsThemSuaXoa/scriptMain.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Xe Đạp Điện E-BIKE DK Miku Max S – Bánh 16 Inches</title>
+        <!-- type font chữ -->
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="./assets/css/base.css">
+        <link rel="stylesheet" href="./assets/css/index.css">
+        <link rel="stylesheet" href="./assets/css/modal_login_register.css">
+        <link rel="stylesheet" href="./assets/css/detail_product.css">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+        <link rel="stylesheet" href="./assets/fonts/fontawesome-free-6.5.2-web/css/all.min.css">
+
+
+        <!-- JS -->
+        <script src="./assets/js/jquery-3.7.1.js"></script>
+        <script src="./assets/js/Scroll.js"></script>
+        <script src="./assets/js/middle__header.js"></script>
+        <script src="./assets/js/detail_product.js"></script>
+        <script src="./assets/js/cart.js"></script>
+        <script src="./assets/js/scriptCheckLogin.js"></script>
+
+    </head>
+    
+    <body>
+        <div id="top-app" class="app">
+            <!-- ------------------------------------------------------HEADER---------------------------------------------------------------- -->
+            <header class="header">
+                <div class="header__top">
+                    <a class="header__top-logo" href="index.html">
+                        <img id="logo" src="./assets/img/logo.png" alt="">
+                    </a>
+                    <div class="search-site">
+                        <input class="text-search" type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..." onkeyup="showSuggestions(this.value)">
+                        <button class="btn-search">
+                            <i class="fa-solid fa-magnifying-glass" style=" background-color: white; color: black;"></i>
+                        </button>
+                        <ul id="suggestions" class="suggestions-list" style="display: none;"></ul>
+                    </div>
+                    <div class="header__top-contact">
+                        <a class="header__top-a" href="">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span >
+                                <span>1800 9473</span><br>
+                                <span>Hotline bán hàng</span>
+                            </span>
+                        </a>                          
+                    </div>
+
+                    <div class="header__top-user">
+                        <a class="header__top-a" href="">
+                            <i class="fa-solid fa-user"></i>
+                            <div>
+                                <a class="a-login" id="accountManagement" style="display: none;" href="accountmanagement.html">Quản lý tài khoản</a>
+                                <a class="a-login" id="login" href="login.html">Đăng nhập</a><a class="a-login" id="logoutButton" style="display: none;" href="">Đăng xuất </a></br>
+                                <a class="a-login" id="register" href="register.html">Đăng ký</a>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="header__top-cart">
+                        <a class="header__top-a" href="cart.html">
+                            <span id="count-in-cart">0</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span style="line-height: 33px;">Giỏ hàng</span>
+                        </a>
+                        <div class="detail-cart">
+                            <!-- <div class="empty__detail-cart">Giỏ hàng trống</div> -->
+
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="header__bottom">
+                    <ul id="txt-banner">
+                        <li>
+                            <div id="all-li1">
+                                <div id="line">
+                                    <i class="line-i"></i>
+                                    <i class="line-i"></i>
+                                    <i class="line-i"></i>
+                                </div>
+                                <a id="category" href="">DANH MỤC SẢN PHẨM</a>
+
+                                <ul id="txt-banner-category">
+                                    <li>
+                                        <a id="a-BOMELLI-bike" href="bomellibrand.html">BOMELLI</a>
+                                    </li>
+                                    <li>
+                                        <a id="a-dkbike-bike" href="dkbikebrands.html">DKBIKE</a>
+                                    </li>
+                                    <li>
+                                        <a id="a-hitase-bike" href="hitasabrands.html">HITASA</a>
+                                    </li>
+                                    <li>
+                                        <a id="a-jvc-bike" href="jvcbrands.html">JVC</a>
+                                    </li>
+                                    <li>
+                                        <a id="a-yadea-bike" href="yadeabrands.html">YADEA</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li><a href="index.html">TRANG CHỦ</a></li>
+                        <li><a href="introduce.html">GIỚI THIỆU</a></li>
+                        <li><a href="news.html">TIN TỨC</a></li>
+                        <!-- <li><a href="">MUA HÀNG</a></li> -->
+                        <li><a id="to-contact" href="#all-contact">LIÊN HỆ</a></li>
+                    </ul>
+                </div>
+            </header>
+            <!-- -----------------------------------------------------------------------MIDDLE---------------------------------------------------------------------- -->
+            <div class="middle">
+                <div class="all__section">
+                    <div class="all__section-header">
+                        <span class="all__section-header-text">Trang chủ</span>
+                        <span class="all__section-header-text">Xe đạp điện học sinh</span>
+                        <span>
+                            Xe Đạp Điện E-BIKE DK Miku Max S – Bánh 16 Inches</span>
+                    </div>
+
+                    <div class="all__section-main">
+                        <div class="__product">
+                            <div class="img__product">
+                                <div class="img__product-big">
+                                    <img id="id-img-product-big" class="img-product-big" src="./assets/img-detail-product/product-detail-3/product1.png" alt="">
+                                </div>
+
+                                <div class="img__product-small">
+                                    <div class="img__product-small-all">
+                                        <img onclick="click_img_small('./assets/img-detail-product/product-detail-3/product1.png')" class="img-product-small" src="./assets/img-detail-product/product-detail-3/product1.png" alt="">
+                                        <img onclick="click_img_small('./assets/img-detail-product/product-detail-3/product2.png')" class="img-product-small" src="./assets/img-detail-product/product-detail-3/product2.png" alt="">
+                                        <img onclick="click_img_small('./assets/img-detail-product/product-detail-3/product3.png')" class="img-product-small" src="./assets/img-detail-product/product-detail-3/product3.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="info__product">
+                                <div class="info__product-title">
+                                    <span>
+                                        Xe Đạp Điện E-BIKE DK Miku Max S – Bánh 16 Inches</span>
+                                </div>
+
+                                <div class="info__product-more">
+                                    <div class="info__product-price">
+                                        <span>Giá:</span>
+                                        <strong>9990000đ</strong>
+                                        <span>12.990.000₫</span>
+                                    </div>
+
+                                    <div style="margin: 20px 0;">
+                                        <span>ƯU ĐÃI KHUYẾN MÃI</span>
+                                    </div>
+
+                                    <DIV class="icon__freeship">
+                                        <span id="icon-freeship">Freeship đơn hàng từ 10.000.000 đ</span>
+                                    </DIV>
+
+                                    <div class="info__product-color">
+                                        <span style="margin-right: 30px;">Màu sắc:</span>
+                                        <button onclick="btn_color('btn-product-color-den')" id="btn-product-color-den" class="btn-product-color">Đen</button>
+                                        <button onclick="btn_color('btn-product-color-do')" id="btn-product-color-do" class="btn-product-color">Đỏ</button>
+                                    </div>
+
+                                    <div class="info__product-quantity">
+                                        <span style="margin-right: 25px;">Số lượng:</span>
+                                        <button onclick="sub_product(this)" id="reduce-product">-</button>
+                                        <input type="text" name="" id="quantity-product" value="1" data-product-id = "quantity-product">
+                                        <button onclick="add_product(this)" id="increase-product">+</button>
+                                    </div>
+
+                                    <button id="btn-add-product-tocart">Thêm vào giỏ hàng</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product__describle">
+                            <p style="font-weight: bold;">Thông số kỹ thuật</p>
+                            <table>
+                                <tr>
+                                    <th>Loại xe/Type</th>
+                                    <td>Xe đạp điện</td>
+                                </tr>
+                                <tr>
+                                    <th>Thương hiệu/Brand</th>
+                                    <td>Hitasa</td>
+                                </tr>
+                                <tr>
+                                    <th>Xuất xứ/Origin</th>
+                                    <td>Việt Nam</td>
+                                </tr>
+                                <tr>
+                                    <th>Phanh (trước/sau)/Brake (Front/Rear)</th>
+                                    <td>Cơ/Cơ</td>
+                                </tr>
+                                <tr>
+                                    <th>Vành (trước/sau)/Rim (Front/Rear)</th>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <th>Ắc quy/Battery</th>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <th>Dung lượng/Capacity	</th>
+                                    <td>48V – 12A</td>
+                                </tr>
+                                <tr>
+                                    <th>Công suất xe/Power</th>
+                                    <td>450W</td>
+                                </tr>
+                                <tr>
+                                    <th>Size xe/Dimension</th>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <th>Quãng đường tối đa/Range</th>
+                                    <td>40-45km/lần sạc</td>
+                                </tr>
+                                <tr>
+                                    <th>Vận tốc tối đa/Speed</th>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <th>Thời gian sạc/Charging time</th>
+                                    <td>6-8h</td>
+                                </tr>
+                                <tr>
+                                    <th>Trọng lượng/Weight</th>
+                                    <td>40kg</td>
+                                </tr>
+                            </table>
+                            </br>
+                            </br>
+                            </br>
+                            <p style="font-weight: bold;margin-left: 20px;">Mô tả sản phẩm</p>
+                            <p style="margin-left: 20px; padding-bottom: 20px;">
+                                <span>- Xe đạp điện DK Miku Max S là phiên bản cải tiến của dòng xe đạp điện DK Miku Max IV. Sở hữu vẻ ngoài với màu sắc đẹp mắt, bộ tem xe hiện đại mang nét tự tin, cá tính. Cũng như được tích hợp các công nghệ hiện đại hàng đầu hiện nay như khóa chống trộm được điều khiển từ xa, giảm sóc trước – sau êm ái khiến mẫu xe đạp điện này trở thành lựa chọn hàng đầu của khách hàng.</span> <br>
+                                <span>- Xe đạp điện DK Miku Max S được trang bị 4 bình ắc quy với dung tích 48V-12Ah nhưng được cải tiến với kích thước hộp ắc quy nhỏ gọn hơn phiên bản cũ. Với công suất cải tiến lên đến 450W xe đạp điện DK Miku Max S di chuyển được quãng đường 40-45km sau mỗi lần sạc đầy. Bộ ắc quy được lắp phía dưới yên xe, được trang bị khoá an toàn để cố định cũng như đảm bảo an toàn khi di chuyển.</span> <br>
+                                <span>- Với kích thước bánh xe 16 inches phù hợp với chiều cao của học sinh, sinh viên, cùng với trọng lượng xe nhẹ giúp người sử dụng hoàn toàn yên tâm sử dụng.
+
+                                    Hệ thống phanh cơ được trang bị trên xe đạp điện DK Miku Max S có tính chính xác và độ nhạy cao giúp cho việc điều chỉnh tốc độ của xe dễ dàng và an toàn.</span> <br>
+                                <span>- Tính năng đặc biệt của xe đạp điện DK Miku Max S chính là bộ khoá thông minh với công nghệ hiện đại giúp chống trộm từ xa cực an toàn. Người sử dụng chỉ cần sử dụng bộ khoá thông minh này sẽ giúp chiếc xe đạp điện của mình luôn được an toàn dù ở bất cứ đâu.
+
+                                    Xe đạp điện DK Miku Max S còn được trang bị giỏ xe với kích thước lớn, tiện lợi để chứa các đồ dùng một cách tiện lợi và dễ dàng khi di chuyển.</span> <br>
+                                <span>- Xe đạp điện DK Miku Max S là lựa chọn hàng đầu của học sinh, sinh viên hay nội trợ khi muốn tìm một phương tiện di chuyển nhanh, tiện lợi và an toàn với mọi loại đường phố. Sở hữu ngay mẫu xe đạp điện này tại Xedien.vn nhé!
+
+                                    Để được tư vấn chi tiết hơn, xin liên hệ hotline 18009473</span> <br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <!-- -----------------------------------------------------------------------FOOTER ------------------------------------------------------------------------>
+             <div id="all-contact" class="footer">
+                <div class="footer__left">
+                    <p><strong>CÔNG TY CỔ PHẦN VÒNG XANH</strong></p>
+                    <p>Hotline: <strong>1800 9473</strong></p>
+                    <p>CSKH: <strong>1800 9063</strong></p>
+                    <p><strong>-TP. HCM</strong>: 100 Hải Thượng Lãn Ông, P.10, Quận 5, TP.HCM</p>
+                    <p>Email: info@xedien.vn</p>
+                    <p>ĐKKD: 0313891315 do sở KH&ĐT TP.HCM cấp 27/11/2023</p>
+                    <li class="social-link">
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/facebook.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/messager.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/zalo.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/youtube.png" alt="">
+                        </a>
+                        <a class="a-img-payment" href="">
+                            <img class="img-payment" src="./assets/img/payment.png" alt="">
+                        </a>
+                    </li>
+                </div>
+    
+
+                <div class="footer__middle">
+                    <ul>
+                        <li id="footer__middle-title">Thông Tin Công Ty</li>
+                        <li><a href="">Chính sách bảo mật thông tin</a></li>
+                        <li><a href="introduce.html">Giới thiệu</a></li>
+                        <li><a href="">Điều khoản sử dụng</a></li>
+                        <li><a href="">Trung tâm bảo hành</a></li>
+                        <li><a href="">Liên hệ, góp ý</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer__right">
+                    <ul>
+                        <li id="footer__middle-title">Hỗ trợ khách hàng</li>
+                        <li><a href="">Chính sách đổi trả hàng</a></li>
+                        <li><a href="">Chính sách bảo hành</a></li>
+                        <li><a href="">Phương thức thanh toán</a></li>
+                        <li><a href="">Giao nhận và vận chuyển</a></li>
+                        <li><a href="">Câu hỏi thường gặp</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- -------------------------------------------------------------------------SUPPORT---------------------------------------------------------------------------- -->
+
+        <div id="support">
+            <a class="a-img-support" title="Fanpage" href="">
+                <img id="icon-support-fb" class="img-support" src="./assets/img/facebook.png" alt="">
+            </a>
+            <a class="a-img-support" title="Chat Messenger" href="">
+                <img id="icon-support-msg" class="img-support" src="./assets/img/messager.png" alt="">
+            </a>
+            <a class="a-img-support" title="Chat Zalo" href="">
+                <img id="icon-support-zl" class="img-support" src="./assets/img/zalo.png" alt="">
+            </a>
+        </div>
+
+        <a href="#app" rel="nofollow" id="back-top" title="Lên đầu trang" style="display: none;">↑</a>
+
+        
+        
+    </body>
+</html>

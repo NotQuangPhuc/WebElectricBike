@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Giới thiêu cửa hàng</title>
+        <!-- type font chữ -->
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="./assets/css/base.css">
+        <link rel="stylesheet" href="./assets/css/index.css">
+        <link rel="stylesheet" href="./assets/css/introduce.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+        <link rel="stylesheet" href="./assets/fonts/fontawesome-free-6.5.2-web/css/all.min.css">
+
+
+        <!-- JS -->
+        <script src="./assets/js/jquery-3.7.1.js"></script>
+        <script src="./assets/js/Scroll.js"></script>
+        <script src="./assets/js/scriptCheckLogin.js"></script>
+
+    </head>
+    
+    <body>
+        <div id="top-app" class="app">
+            <!-- ------------------------------------------------------HEADER---------------------------------------------------------------- -->
+            <header class="header">
+                <div class="header__top">
+                    <a class="header__top-logo" href="index.html">
+                        <img id="logo" src="./assets/img/logo.png" alt="">
+                    </a>
+                    <div class="search-site">
+                        <input class="text-search" type="text" id="search-input" placeholder="Tìm kiếm sản phẩm..." onkeyup="showSuggestions(this.value)">
+                        <button class="btn-search">
+                            <i class="fa-solid fa-magnifying-glass" style=" background-color: white; color: black;"></i>
+                        </button>
+                        <ul id="suggestions" class="suggestions-list" style="display: none;"></ul>
+                    </div>
+                    <div class="header__top-contact">
+                        <a class="header__top-a" href="">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span >
+                                <span>1800 9473</span><br>
+                                <span>Hotline bán hàng</span>
+                            </span>
+                        </a>                          
+                    </div>
+
+                    <div class="header__top-user">
+                        <a class="header__top-a" href="">
+                            <i class="fa-solid fa-user"></i>
+                            <div>
+                                <a class="a-login" id="accountManagement" style="display: none;" href="accountmanagement.html">Quản lý tài khoản</a>
+                                <a class="a-login" id="login" href="login.html">Đăng nhập</a><a class="a-login" id="logoutButton" style="display: none;" href="">Đăng xuất </a></br>
+                                <a class="a-login" id="register" href="register.html">Đăng ký</a>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="header__top-cart">
+                        <a class="header__top-a" href="cart.html">
+                            <span id="count-in-cart">0</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span style="line-height: 33px;">Giỏ hàng</span>
+                        </a>
+                        <div class="detail-cart">
+                            <!-- <div class="empty__detail-cart">Giỏ hàng trống</div> -->
+
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="header__bottom">
+                    <ul id="txt-banner">
+                        <li>
+                            <div id="all-li1">
+                                <div id="line">
+                                    <i class="line-i"></i>
+                                    <i class="line-i"></i>
+                                    <i class="line-i"></i>
+                                </div>
+                                <a id="category" href="">DANH MỤC SẢN PHẨM</a>
+
+                                <ul id="txt-banner-category">
+                                    <li id="rubik-basic">
+                                        <a id="a-BOMELLI-bike" href="bomellibrand.html">BOMELLI</a>
+                                    </li>
+                                    <li id="rubik-variant">
+                                        <a id="a-dkbike-bike" href="dkbikebrands.html">DKBIKE</a>
+                                    </li>
+                                    <li id="rubik-combo">
+                                        <a id="a-hitase-bike" href="hitasabrands.html">HITASA</a>
+                                    </li>
+                                    <li id="rubik-accessory">
+                                        <a id="a-jvc-bike" href="jvcbrands.html">JVC</a>
+                                    </li>
+                                    <li id="rubik-spiner">
+                                        <a id="a-yadea-bike" href="yadeabrands.html">YADEA</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li><a href="index.html">TRANG CHỦ</a></li>
+                        <li><a href="introduce.html">GIỚI THIỆU</a></li>
+                        <li><a href="news.html">TIN TỨC</a></li>
+                        <!-- <li><a href="">MUA HÀNG</a></li> -->
+                        <li><a id="to-contact" href="#all-contact">LIÊN HỆ</a></li>
+                    </ul>
+                </div>
+            </header>
+            <!-- -----------------------------------------------------------------------MIDDLE---------------------------------------------------------------------- -->
+            <div class="middle">
+                <div class="middle__all-text">
+                    <div class="middle__all-text1">
+                        <img style="width: 500px; height: 500px; margin-left: 340px;" src="./assets/img/introduce.png" alt="">
+                        <div class="middle__all-text-title">GIỚI THIỆU</div>
+                        <div class="middle__all-text-main">
+                            <span>
+                                Xedien.vn là chuỗi siêu thị xe đạp, xe điện đầu tiên cho cả gia đình, hiện đang có 4 địa điểm tại thành phố Hồ Chí Minh, Thành phố Biên Hoà và đang thực hiện kế hoạch mở 100 cửa hàng trên toàn quốc vào 2025. Với đội ngũ đam mê xe đạp, xe điện và mong muốn đem đến cho các khách hàng trải nghiệm tốt nhất, phục vụ nhu cầu di chuyển hằng ngày và cân bằng cuộc sống. Xedien.vn được đầu tư bởi những đối tác có kinh nghiệm trong ngành xe đạp, xe điện, vận hành chuỗi và quỹ đầu tư chuyên nghiệp.
+                                Tại Xedien.vn, quý khách có thể mua sắm online hoặc tại nhiều địa điểm cửa hàng với nhiều thương hiệu xe điện lớn trên thị trường như DK Bike, YADEA, Hitasa, JVC,…  Xedien.vn luôn cập nhật các mẫu mã mới nhất thị trường, kiểu dáng phong phú, đa dạng, đáp ứng mọi nhu cầu của thị trường từ sản phẩm phổ thông cho đến cao cấp với mức giá hợp lý và phù hợp mới mọi đối tượng khách hàng. Kèm theo đó là chế độ hậu mãi hoàn hảo, cùng với các dịch vụ kỹ thuật chuyên nghiệp.
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="middle__all-text3">
+                        <div class="middle__all-text-main">
+                            <div class="middle__all-text-main1">
+                                <span>
+                                    <strong class="strong__title">Tầm nhìn:</strong>
+                                    Trở thành nhà cung cấp xe điện số 1 với dịch vụ khách hàng tốt nhất.
+                                </span>
+                            </div>
+
+                            <div class="middle__all-text-main2">
+                                <span>
+                                    <strong class="strong__title">Sứ mệnh:</strong>
+                                    Giúp cộng đồng xây dựng phong cách sống lành mạnh qua việc đạp xe.
+                                </span>
+                            </div>
+
+                            <div class="middle__all-text-main3">
+                                <span>
+                                    <strong class="strong__title">Giá trị cốt lõi:</strong>
+                                    Đội ngũ nhân viên Xedien.vn luôn tuân thủ 5 Giá trị cốt lõi, điều tạo nên Văn hóa Doanh nghiệp của chúng tôi:
+                                </span>
+                            </div>
+                            <div class="middle__all-text-main4">
+                                <span>
+                                    <strong class="strong__title">1. Tận tâm với khách hàng:<br> </strong>
+                                    – Luôn đặc sự hài lòng của khách hàng là ưu tiên số 1 trong mọi suy nghĩ và hành động của chính mình.<br>
+                                    – Thành thật xin lỗi và không tranh luận đúng sai là trân trọng niềm tin và ủng hộ của khách hàng.<br>
+                                    – Luôn chủ động cười, chào, cảm ơn khách hàng như người thân.<br>
+                                    – Nếu khách hàng là Nội bộ, luôn tận tâm, chủ động và đưa ra giải pháp, hành động cho đến khi hài lòng.<br> 
+                                    <strong class="strong__title">2. Làm đúng cam kết và nhận trách nhiệm:<br> </strong>
+                                    – Nói gì, làm đó. Nhận trách nhiệm và giải quyết hậu quả khi không giữ lời.<br>
+                                    – Làm đúng quy trình, không làm dối, không làm tắt.<br>
+                                    – Sau khi ĐÃ NỖ LỰC HẾT SỨC ĐỂ LÀM mà vẫn không thể giữ được cam kết của mình, bạn phải thực hiện đủ 3 việc:<br>
+                                    + Thông tin cho người liên quan biết sớm nhất, nói rõ chuyện gì đã xảy ra trong thực tế, được dẫn chứng bằng số liệu.<br> 
+                                    + Tự đánh giá mình đã làm gì và đã không làm gì để thực hiện cam kết này. Nhận trách nhiệm và không đẩy trách nhiệm cho người khác.<br> 
+                                    + Đưa ra hành động mới và cam kết được đồng thuận với người liên quan để khôi phục lòng tin.<br> 
+                                    <strong class="strong__title">3. Trung thực:<br> </strong>
+                                    – Minh bạch rõ ràng về tiền bạc và các mối quan hệ với đồng đội và khách hàng.<br>
+                                    <strong class="strong__title">4. Làm việc với tinh thần đồng đội: <br> </strong>
+                                    – Thành thật quan tâm đến đồng đội là sẵn lòng hỗ trợ, hướng dẫn, động viên để họ hoàn thành tốt công việc, không làm thay, không bao che.<br>
+                                    – Thành thật biết ơn những đồng đội đã cống hiến thời gian, sức khoẻ, tuổi thanh xuân để phát triển doanh nghiệp.<br>
+                                    <strong class="strong__title">5. Máu lửa và nhiệt huyết trong công việc:<br> </strong>
+                                    – Luôn nói “YES”, làm thật nhanh, không ngại khó.<br>
+                                    – Tập trung, nhiệt tình, nhiệt huyết trong công việc.<br>
+                                    – Tìm được công việc yêu thích, thoát khỏi vùng an toàn, cháy hết mình không ngại thay đổi, sẵn sàng học hỏi, đối đầu với tất cả những khó khăn thách thức để tìm ra những giải pháp hoàn thành công việc một cách tốt nhất.<br>
+                                    – Quyết liệt giải quyết vấn đề và công việc đến tận gốc, nhanh chóng. Việc hôm nay không để ngày mai.<br>
+
+                                    Đến ngay các địa chỉ Showroom của Xedien.vn để sở hữu sản phẩm:<br>
+
+                                    CH1: 176 Võ Văn Ngân, phường Bình Thọ, Quận Thủ Đức, TP. Thủ Đức, HCM<br>
+                                    CH2: 458 Nguyễn Thị Thập, Phường Tân Quy, Quận 7, TP.HCM<br>
+                                    CH3: 968 Âu Cơ, Phường 14, Quận Tân Bình, TP.HCM<br>
+                                    CH4: 553-555 Phạm Văn Thuận, Phường Tam Hiệp, TP. Biên Hòa, Đồng Nai<br>
+                                    CH5: 32-37 Đồng Khởi, Phường Tam Hiệp, TP. Biên Hòa, Đồng Nai<br>
+                                    CH6: 63C Võ Thị Sáu, P. 6, Quận 3, TP. HCM<br>
+                                    CH7: 843 Quang Trung, P. 12, Quận Gò Vấp, TP. HCM <br>
+                                    CH8: 220 Lê Văn Quới, P. Bình Hưng Hoà A, Quận Bình Tân, TP. HCM (Coming soon)<br>
+                                    Website: https://xedien.vn/<br>
+                                    Hệ thống cửa hàng Xedien.vn: http://xedien.vn/cua-hang/<br>
+                                    ☎️Hotline: 1800 9473<br><br>
+                                </span>
+                            </div>
+                        </div>
+                        <img style="width: 100%; height: 100%;" src="./assets/img/adv2.jpg" alt="">
+                    </div>
+                </div>
+                
+            </div>
+
+             <!-- -----------------------------------------------------------------------FOOTER ------------------------------------------------------------------------>
+             <div id="all-contact" class="footer">
+                <div class="footer__left">
+                    <p><strong>CÔNG TY CỔ PHẦN VÒNG XANH</strong></p>
+                    <p>Hotline: <strong>1800 9473</strong></p>
+                    <p>CSKH: <strong>1800 9063</strong></p>
+                    <p><strong>-TP. HCM</strong>: 100 Hải Thượng Lãn Ông, P.10, Quận 5, TP.HCM</p>
+                    <p>Email: info@xedien.vn</p>
+                    <p>ĐKKD: 0313891315 do sở KH&ĐT TP.HCM cấp 27/11/2023</p>
+                    <li class="social-link">
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/facebook.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/messager.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/zalo.png" alt="">
+                        </a>
+                        <a class="a-img-contact" href="">
+                            <img class="img-contact" src="./assets/img/youtube.png" alt="">
+                        </a>
+                        <a class="a-img-payment" href="">
+                            <img class="img-payment" src="./assets/img/payment.png" alt="">
+                        </a>
+                    </li>
+                </div>
+    
+
+                <div class="footer__middle">
+                    <ul>
+                        <li id="footer__middle-title">Thông Tin Công Ty</li>
+                        <li><a href="">Chính sách bảo mật thông tin</a></li>
+                        <li><a href="introduce.html">Giới thiệu</a></li>
+                        <li><a href="">Điều khoản sử dụng</a></li>
+                        <li><a href="">Trung tâm bảo hành</a></li>
+                        <li><a href="">Liên hệ, góp ý</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer__right">
+                    <ul>
+                        <li id="footer__middle-title">Hỗ trợ khách hàng</li>
+                        <li><a href="">Chính sách đổi trả hàng</a></li>
+                        <li><a href="">Chính sách bảo hành</a></li>
+                        <li><a href="">Phương thức thanh toán</a></li>
+                        <li><a href="">Giao nhận và vận chuyển</a></li>
+                        <li><a href="">Câu hỏi thường gặp</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- -------------------------------------------------------------------------SUPPORT---------------------------------------------------------------------------- -->
+
+        <div id="support">
+            <a class="a-img-support" title="Fanpage" href="">
+                <img id="icon-support-fb" class="img-support" src="./assets/img/facebook.png" alt="">
+            </a>
+            <a class="a-img-support" title="Chat Messenger" href="">
+                <img id="icon-support-msg" class="img-support" src="./assets/img/messager.png" alt="">
+            </a>
+            <a class="a-img-support" title="Chat Zalo" href="">
+                <img id="icon-support-zl" class="img-support" src="./assets/img/zalo.png" alt="">
+            </a>
+        </div>
+
+        <a href="#app" rel="nofollow" id="back-top" title="Lên đầu trang" style="display: none;">↑</a>
+
+        
+        <!-- -----------------------------------------------------------Tạo lớp MODAL cho login và register-----------------------------------------  -->
+
+        
+    </body>
+</html>
